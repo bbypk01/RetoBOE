@@ -321,13 +321,13 @@ public class BOEConsultaAPI {
                         .card h2 { font-size: 1.15rem; color: #0f172a; margin-bottom: 20px; }
                         .grid-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
                         .field label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 6px; color: #334155; }
-                        .field input, .field select { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.95rem; background: #fff; }
+                        .field input, .field select { width: 100%%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.95rem; background: #fff; }
                         .hint { display: block; font-size: 0.78rem; color: #64748b; margin-top: 6px; }
                         .actions { display: flex; justify-content: center; gap: 12px; margin-top: 24px; }
                         .btn-primary { background: #1e3a8a; color: #fff; border: none; padding: 11px 24px; border-radius: 8px; font-weight: 600; cursor: pointer; }
                         .btn-secondary { background: #e2e8f0; color: #334155; text-decoration: none; padding: 11px 22px; border-radius: 8px; font-weight: 600; display: inline-flex; align-items: center; }
                         .summary-bar { background: #eff6ff; border-left: 4px solid #1d4ed8; padding: 12px 16px; border-radius: 6px; margin-bottom: 18px; font-size: 0.95rem; color: #1e3a8a; }
-                        table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+                        table { width: 100%%; border-collapse: collapse; font-size: 0.92rem; }
                         th { background: #f8fafc; text-align: left; padding: 12px 14px; border-bottom: 2px solid #e2e8f0; color: #334155; font-weight: 700; }
                         td { padding: 14px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
                         .badge { display: inline-block; background: #e0f2fe; color: #0369a1; padding: 4px 10px; border-radius: 999px; font-size: 0.8rem; font-weight: 600; white-space: nowrap; }
