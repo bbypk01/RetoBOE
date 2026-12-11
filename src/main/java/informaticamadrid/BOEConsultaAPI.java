@@ -117,7 +117,7 @@ public class BOEConsultaAPI {
         }
 
         JsonNode root = MAPPER.readTree(response.body());
-        JsonNode diarios = getNodes(root.path("data").path("sumario").path("diario"));
+        List<JsonNode> diarios = getNodes(root.path("data").path("sumario").path("diario"));
 
         List<OfertaBOE> ofertas = new ArrayList<>();
         boolean mostrarTodo = puesto.equals("*") || puesto.equalsIgnoreCase("todas") || puesto.equalsIgnoreCase("todos");
