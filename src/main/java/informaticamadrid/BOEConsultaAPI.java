@@ -220,8 +220,7 @@ public class BOEConsultaAPI {
         String txt = normalizar(departamento + " " + titulo);
         if (txt.contains("madrid")) return "Comunidad de Madrid";
         if (txt.contains("cataluna") || txt.contains("barcelona") || txt.contains("girona") || txt.contains("lleida") || txt.contains("tarragona")) return "Cataluña";
-        if (txt.contains("andalucia") || txt.contains("sevilla")
-if (txt.contains("andalucia") || txt.contains("sevilla") || txt.contains("malaga") || txt.contains("granada") || txt.contains("cordoba") || txt.contains("cadiz") || txt.contains("almeria") || txt.contains("jaen") || txt.contains("huelva")) return "Andalucía";
+        if (txt.contains("andalucia") || txt.contains("sevilla") || txt.contains("malaga") || txt.contains("granada") || txt.contains("cordoba") || txt.contains("cadiz") || txt.contains("almeria") || txt.contains("jaen") || txt.contains("huelva")) return "Andalucía";
         if (txt.contains("valencia") || txt.contains("alicante") || txt.contains("castellon")) return "Comunitat Valenciana";
         if (txt.contains("galicia") || txt.contains("coruna") || txt.contains("pontevedra") || txt.contains("lugo") || txt.contains("ourense")) return "Galicia";
         if (txt.contains("pais vasco") || txt.contains("euskadi") || txt.contains("bizkaia") || txt.contains("vizcaya") || txt.contains("gipuzkoa") || txt.contains("guipuzcoa") || txt.contains("alava") || txt.contains("araba")) return "País Vasco";
@@ -310,35 +309,30 @@ if (txt.contains("andalucia") || txt.contains("sevilla") || txt.contains("malaga
                     <meta name="viewport" content="width=device-width, initial-scale=1.0">
                     <title>Buscador de Empleo Público - BOE Técnico Auxiliar de Informática</title>
                     <style>
-                        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
-                        body { background-color: #f1f5f9; color: #1e293b; line-height: 1.5; }
-                        header { background: linear-gradient(135deg, #1e3a8a, #1d4ed8); color: white; padding: 24px 32px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
-                        header h1 { font-size: 1.5rem; font-weight: 800; letter-spacing: 0.5px; }
+                        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+                        body { background: #f1f5f9; color: #1e293b; line-height: 1.5; }
+                        header { background: linear-gradient(135deg, #1e3a8a, #1d4ed8); color: #fff; padding: 24px 32px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+                        header h1 { font-size: 1.5rem; font-weight: 800; }
                         header p { font-size: 0.9rem; color: #dbeafe; margin-top: 4px; }
                         .sync-box { background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.25); padding: 10px 16px; border-radius: 8px; font-size: 0.85rem; }
                         .sync-dot { color: #4ade80; font-weight: bold; }
                         main { max-width: 1120px; margin: 28px auto; padding: 0 20px; }
-                        .card { background: white; border-radius: 12px; padding: 24px 28px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); margin-bottom: 24px; border: 1px solid #e2e8f0; }
+                        .card { background: #fff; border-radius: 12px; padding: 24px 28px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); margin-bottom: 24px; border: 1px solid #e2e8f0; }
                         .card h2 { font-size: 1.15rem; color: #0f172a; margin-bottom: 20px; }
                         .grid-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
                         .field label { display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 6px; color: #334155; }
                         .field input, .field select { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.95rem; background: #fff; }
-                        .field input:focus, .field select:focus { outline: none; border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37,99,235,0.15); }
                         .hint { display: block; font-size: 0.78rem; color: #64748b; margin-top: 6px; }
                         .actions { display: flex; justify-content: center; gap: 12px; margin-top: 24px; }
-                        .btn-primary { background: #1e3a8a; color: white; border: none; padding: 11px 24px; border-radius: 8px; font-weight: 600; font-size: 0.95rem; cursor: pointer; transition: background 0.2s; }
-                        .btn-primary:hover { background: #1d4ed8; }
-                        .btn-secondary { background: #e2e8f0; color: #334155; text-decoration: none; padding: 11px 22px; border-radius: 8px; font-weight: 600; font-size: 0.95rem; display: inline-flex; align-items: center; }
-                        .btn-secondary:hover { background: #cbd5e1; }
+                        .btn-primary { background: #1e3a8a; color: #fff; border: none; padding: 11px 24px; border-radius: 8px; font-weight: 600; cursor: pointer; }
+                        .btn-secondary { background: #e2e8f0; color: #334155; text-decoration: none; padding: 11px 22px; border-radius: 8px; font-weight: 600; display: inline-flex; align-items: center; }
                         .summary-bar { background: #eff6ff; border-left: 4px solid #1d4ed8; padding: 12px 16px; border-radius: 6px; margin-bottom: 18px; font-size: 0.95rem; color: #1e3a8a; }
                         table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
                         th { background: #f8fafc; text-align: left; padding: 12px 14px; border-bottom: 2px solid #e2e8f0; color: #334155; font-weight: 700; }
                         td { padding: 14px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
-                        tr:hover td { background: #f8fafc; }
                         .badge { display: inline-block; background: #e0f2fe; color: #0369a1; padding: 4px 10px; border-radius: 999px; font-size: 0.8rem; font-weight: 600; white-space: nowrap; }
-                        .btn-pdf { display: inline-block; background: #dc2626; color: white; text-decoration: none; padding: 6px 12px; border-radius: 6px; font-size: 0.82rem; font-weight: 600; white-space: nowrap; }
-                        .btn-pdf:hover { background: #b91c1c; }
-                        .btn-ver-todas { display: inline-block; margin-top: 12px; background: #1d4ed8; color: white; text-decoration: none; padding: 8px 16px; border-radius: 6px; font-size: 0.88rem; font-weight: 600; }
+                        .btn-pdf { display: inline-block; background: #dc2626; color: #fff; text-decoration: none; padding: 6px 12px; border-radius: 6px; font-size: 0.82rem; font-weight: 600; white-space: nowrap; }
+                        .btn-ver-todas { display: inline-block; margin-top: 12px; background: #1d4ed8; color: #fff; text-decoration: none; padding: 8px 16px; border-radius: 6px; font-size: 0.88rem; font-weight: 600; }
                         .empty-msg { text-align: center; padding: 36px 20px; color: #64748b; }
                         footer { text-align: center; color: #64748b; font-size: 0.82rem; padding: 20px; }
                     </style>
@@ -354,7 +348,6 @@ if (txt.contains("andalucia") || txt.contains("sevilla") || txt.contains("malaga
                             <div>Última sincronización: <strong>%s</strong></div>
                         </div>
                     </header>
-
                     <main>
                         <section class="card">
                             <h2>Búsqueda de ofertas de empleo público en el BOE</h2>
@@ -381,7 +374,6 @@ if (txt.contains("andalucia") || txt.contains("sevilla") || txt.contains("malaga
                                 </div>
                             </form>
                         </section>
-
                         <section class="card">
                             <h2>Resultados de la Búsqueda</h2>
                             <div class="summary-bar">
@@ -397,14 +389,11 @@ if (txt.contains("andalucia") || txt.contains("sevilla") || txt.contains("malaga
                                             <th>Enlace BOE</th>
                                         </tr>
                                     </thead>
-                                    <tbody>
-                                        %s
-                                    </tbody>
+                                    <tbody>%s</tbody>
                                 </table>
                             </div>
                         </section>
                     </main>
-
                     <footer>
                         Proyecto Técnico Auxiliar de Informática - IES Ignacio Ellacuría | Actualización automática vía API Oficial del BOE
                     </footer>
